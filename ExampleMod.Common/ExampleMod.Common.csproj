@@ -4,7 +4,13 @@
         <TargetFramework>net10.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <!-- The server project, which generates the server members of the shapes declared here -->
+        <SdkServerCompanion>ExampleMod.Server</SdkServerCompanion>
     </PropertyGroup>
+
+    <ItemGroup>
+        <CompilerVisibleProperty Include="SdkServerCompanion" />
+    </ItemGroup>
 
     <!-- Shared code for both halves, so it may only use what both hosts provide. The shared SDK
          package holds exactly that, plus the source generator. -->
